@@ -1,0 +1,7 @@
+venv/
+genAI/
+python3env/
+
+*.pyc
+.vscode/
+*.env
