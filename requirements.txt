@@ -16,4 +16,14 @@ python-dotenv>=1.0
 
 wikipedia
 
-langchain-text-splitter
+langchain-text-splitters
+
+langchain-openai
+
+chromadb
+
+sentence_transformers
+
+langchain_huggingface
+
+faiss-cpu
