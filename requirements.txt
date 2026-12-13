@@ -29,3 +29,15 @@ langchain_huggingface
 faiss-cpu
 
 langchain_chroma
+
+langchain_groq
+
+fastapi
+
+uvicorn
+
+langserve
+
+sse_starlette
+
+streamlit
