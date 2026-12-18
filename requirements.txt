@@ -41,3 +41,7 @@ langserve
 sse_starlette
 
 streamlit
+
+langchain-google-vertexai
+
+langchain-google-genai
