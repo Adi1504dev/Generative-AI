@@ -49,3 +49,5 @@ langchain-google-genai
 langgraph
 
 langsmith
+
+langchain_tavily
