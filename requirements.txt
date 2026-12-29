@@ -59,3 +59,25 @@ youtube_transcript_api
 unstructured
 
 pytube
+
+langchain-huggingface
+
+huggingface_hub
+
+transformers
+
+torch
+
+cassio
+
+datasets
+
+tiktoken
+
+greenlet
+
+cassandra-driver 
+
+pyasyncore
+
+langchain_nvidia_ai_endpoints 
